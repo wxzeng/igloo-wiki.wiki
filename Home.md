@@ -6,3 +6,9 @@ http://mysql.rjweb.org/doc.php/latlng#a_solution_first_the_principles
 
 * Changing cognito user
 https://aws.amazon.com/premiumsupport/knowledge-center/cognito-change-user-pool-attributes/
+
+
+https://www.npmjs.com/package/google-map-react
+
+Prototype
+http://google-map-react.github.io/google-map-react/map/main/
