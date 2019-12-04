@@ -12,3 +12,6 @@ https://www.npmjs.com/package/google-map-react
 
 Prototype
 http://google-map-react.github.io/google-map-react/map/main/
+
+Best way to structure reactjs
+https://medium.com/@Charles_Stover/optimal-file-structure-for-react-applications-f3e35ad0a145
