@@ -18,3 +18,6 @@ https://medium.com/@Charles_Stover/optimal-file-structure-for-react-applications
 
 ComponentDidUpdate
 https://developmentarc.gitbooks.io/react-indepth/content/life_cycle/update/postrender_with_componentdidupdate.html
+
+building a search bar
+https://dev.to/iam_timsmith/lets-build-a-search-bar-in-react-120j
