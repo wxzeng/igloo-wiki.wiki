@@ -21,3 +21,6 @@ https://developmentarc.gitbooks.io/react-indepth/content/life_cycle/update/postr
 
 building a search bar
 https://dev.to/iam_timsmith/lets-build-a-search-bar-in-react-120j
+
+generate valid address
+https://stackoverflow.com/questions/49638992/generating-test-data-how-to-generate-a-valid-address-for-a-given-us-zipcode
