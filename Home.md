@@ -24,3 +24,6 @@ https://dev.to/iam_timsmith/lets-build-a-search-bar-in-react-120j
 
 generate valid address
 https://stackoverflow.com/questions/49638992/generating-test-data-how-to-generate-a-valid-address-for-a-given-us-zipcode
+
+some stuff on aws lambda permissioning
+https://dzone.com/articles/building-serverless-apps-with-aws-lambda
