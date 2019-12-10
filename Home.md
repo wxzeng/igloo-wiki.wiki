@@ -27,3 +27,6 @@ https://stackoverflow.com/questions/49638992/generating-test-data-how-to-generat
 
 some stuff on aws lambda permissioning
 https://dzone.com/articles/building-serverless-apps-with-aws-lambda
+
+JS asynchronicity 
+https://stackoverflow.com/questions/23667086/why-is-my-variable-unaltered-after-i-modify-it-inside-of-a-function-asynchron
