@@ -29,4 +29,7 @@ some stuff on aws lambda permissioning
 https://dzone.com/articles/building-serverless-apps-with-aws-lambda
 
 JS asynchronicity 
-https://stackoverflow.com/questions/23667086/why-is-my-variable-unaltered-after-i-modify-it-inside-of-a-function-asynchron
+* https://stackoverflow.com/questions/14220321/how-do-i-return-the-response-from-an-asynchronous-call/14220323#14220323
+* https://stackoverflow.com/questions/23667086/why-is-my-variable-unaltered-after-i-modify-it-inside-of-a-function-asynchron
+* https://stackoverflow.com/questions/14220321/how-do-i-return-the-response-from-an-asynchronous-call/14220323#14220323
+* https://stackoverflow.com/questions/10058814/get-data-from-fs-readfile/10058879#10058879
