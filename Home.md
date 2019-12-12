@@ -15,6 +15,7 @@ http://google-map-react.github.io/google-map-react/map/main/
 
 Best way to structure reactjs
 https://medium.com/@Charles_Stover/optimal-file-structure-for-react-applications-f3e35ad0a145
+https://levelup.gitconnected.com/structure-your-react-redux-project-for-scalability-and-maintainability-618ad82e32b7
 
 ComponentDidUpdate
 https://developmentarc.gitbooks.io/react-indepth/content/life_cycle/update/postrender_with_componentdidupdate.html
