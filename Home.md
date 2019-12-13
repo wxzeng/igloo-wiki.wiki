@@ -39,3 +39,6 @@ JS asynchronicity
 
 Redux tutorial
 https://www.youtube.com/watch?v=3sjMRS1gJys
+
+Where to fetch data with redux
+https://daveceddia.com/where-fetch-data-redux/
