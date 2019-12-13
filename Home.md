@@ -42,3 +42,6 @@ https://www.youtube.com/watch?v=3sjMRS1gJys
 
 Where to fetch data with redux
 https://daveceddia.com/where-fetch-data-redux/
+
+when to use redux connect
+https://blog.logrocket.com/react-redux-connect-when-and-how-to-use-it-f2a1edab2013/
