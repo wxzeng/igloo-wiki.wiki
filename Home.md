@@ -45,3 +45,6 @@ https://daveceddia.com/where-fetch-data-redux/
 
 when to use redux connect
 https://blog.logrocket.com/react-redux-connect-when-and-how-to-use-it-f2a1edab2013/
+
+redux error handle
+https://stackoverflow.com/questions/34403269/what-is-the-best-way-to-deal-with-a-fetch-error-in-react-redux
