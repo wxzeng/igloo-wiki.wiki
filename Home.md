@@ -1,5 +1,6 @@
 * Google map creating markers
 https://scotch.io/tutorials/react-apps-with-the-google-maps-api-and-google-maps-react
+https://www.newline.co/fullstack-react/articles/how-to-write-a-google-maps-react-component/
 
 * MYsql long lat calc
 http://mysql.rjweb.org/doc.php/latlng#a_solution_first_the_principles
