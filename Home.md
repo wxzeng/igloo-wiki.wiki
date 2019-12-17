@@ -57,3 +57,6 @@ https://blog.logrocket.com/react-redux-connect-when-and-how-to-use-it-f2a1edab20
 
 redux error handle
 https://stackoverflow.com/questions/34403269/what-is-the-best-way-to-deal-with-a-fetch-error-in-react-redux
+
+building a search engine
+https://codeburst.io/how-to-build-great-react-search-experiences-quickly-8c69081f328d
