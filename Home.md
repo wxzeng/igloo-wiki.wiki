@@ -42,6 +42,8 @@ https://www.youtube.com/watch?v=3sjMRS1gJys
 
 redux persist
 https://itnext.io/react-native-why-you-should-be-using-redux-persist-8ad1d68fa48b
+https://blog.reactnativecoach.com/the-definitive-guide-to-redux-persist-84738167975
+
 Where to fetch data with redux
 https://daveceddia.com/where-fetch-data-redux/
 
