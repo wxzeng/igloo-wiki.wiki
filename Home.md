@@ -3,6 +3,8 @@ https://scotch.io/tutorials/react-apps-with-the-google-maps-api-and-google-maps-
 https://www.newline.co/fullstack-react/articles/how-to-write-a-google-maps-react-component/
 * google map
 https://reactjsexample.com/a-react-component-that-uses-the-google-maps-api/
+* Gmap radius calc
+https://stackoverflow.com/questions/3525670/radius-of-viewable-region-in-google-maps-v3
 
 * MYsql long lat calc
 http://mysql.rjweb.org/doc.php/latlng#a_solution_first_the_principles
