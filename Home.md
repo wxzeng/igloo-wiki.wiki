@@ -60,3 +60,7 @@ https://stackoverflow.com/questions/34403269/what-is-the-best-way-to-deal-with-a
 
 building a search engine
 https://codeburst.io/how-to-build-great-react-search-experiences-quickly-8c69081f328d
+
+react with elastic search
+https://medium.appbase.io/how-to-build-a-movie-search-app-with-react-and-elasticsearch-2470f202291c
+https://codeburst.io/how-to-build-a-yelp-like-search-app-using-react-and-elasticsearch-36a432bf6f92
