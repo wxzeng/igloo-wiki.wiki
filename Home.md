@@ -66,3 +66,4 @@ https://medium.appbase.io/how-to-build-a-movie-search-app-with-react-and-elastic
 https://codeburst.io/how-to-build-a-yelp-like-search-app-using-react-and-elasticsearch-36a432bf6f92
 
 lambda chain
+https://stackoverflow.com/questions/31714788/can-an-aws-lambda-function-call-another
