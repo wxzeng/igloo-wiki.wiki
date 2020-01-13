@@ -67,3 +67,6 @@ https://codeburst.io/how-to-build-a-yelp-like-search-app-using-react-and-elastic
 
 lambda chain
 https://stackoverflow.com/questions/31714788/can-an-aws-lambda-function-call-another
+
+resize event detection
+https://goshakkk.name/different-mobile-desktop-tablet-layouts-react/
