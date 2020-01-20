@@ -70,3 +70,6 @@ https://stackoverflow.com/questions/31714788/can-an-aws-lambda-function-call-ano
 
 resize event detection
 https://goshakkk.name/different-mobile-desktop-tablet-layouts-react/
+
+Add advanced filtering to a React app using React Context API
+https://developerhandbook.com/react/advanced-filtering-using-react-context-api/
